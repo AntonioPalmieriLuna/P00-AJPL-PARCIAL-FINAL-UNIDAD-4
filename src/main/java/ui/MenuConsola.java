@@ -77,9 +77,9 @@ public class MenuConsola {
     }
 
     private void mostrarOpciones() {
-        System.out.println("====================================================");
+        System.out.println("--------------------------------------------------------------------");
         System.out.println("   SISTEMA DE GESTION - " + guarderia.getNombre().toUpperCase());
-        System.out.println("====================================================");
+        System.out.println("----------------------------------------------------------------------");
         System.out.println("1. Listar niños matriculados (activos y bajas)");
         System.out.println("2. Matricular nuevo niño");
         System.out.println("3. Dar de baja a un niño");
@@ -90,7 +90,7 @@ public class MenuConsola {
         System.out.println("8. Consultar fecha de ultima comida de un niño");
         System.out.println("9. Generar gasto mensual y cargo a cuenta");
         System.out.println("0. Salir");
-        System.out.println("----------------------------------------------------");
+        System.out.println("--------------------------------------------");
     }
 
     private void listarNinos() {
