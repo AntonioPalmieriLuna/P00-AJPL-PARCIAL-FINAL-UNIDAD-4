@@ -39,7 +39,7 @@ public class GastoMensual {
 
     public void setAnio(int anio) {
         if (anio < 2000) {
-            throw new IllegalArgumentException("El anio no es valido.");
+            throw new IllegalArgumentException("El año no es valido.");
         }
         this.anio = anio;
     }

@@ -90,7 +90,7 @@ public class MenuConsola {
         System.out.println("8. Consultar fecha de ultima comida de un niño");
         System.out.println("9. Generar gasto mensual y cargo a cuenta");
         System.out.println("0. Salir");
-        System.out.println("--------------------------------------------");
+        System.out.println("------------------------------------------------------------------------");
     }
 
     private void listarNinos() {

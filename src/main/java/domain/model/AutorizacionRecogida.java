@@ -32,7 +32,7 @@ public class AutorizacionRecogida {
 
     public void setRelacion(String relacion) {
         if (relacion == null || relacion.trim().isEmpty()) {
-            throw new IllegalArgumentException("La relacion con el nino es obligatoria.");
+            throw new IllegalArgumentException("La relacion con el niño es obligatoria.");
         }
         this.relacion = relacion.trim();
     }

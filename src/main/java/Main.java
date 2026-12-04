@@ -14,7 +14,7 @@ public class Main {
     public static void main(String[] args) {
         //Instanciar la guarderia con tarifas mensuales y diarias
         Guarderia guarderia = new Guarderia(
-                "Guarderia Pequenos Exploradores",
+                "Guarderia Pequeños Exploradores",
                 "Manga Calle Real #24-15, Cartagena",
                 "605-6601234",
                 450000.0,
