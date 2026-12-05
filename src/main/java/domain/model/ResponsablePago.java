@@ -5,10 +5,7 @@ public class ResponsablePago extends Persona {
 
     public ResponsablePago(String dni, String nombre, String direccion, String numeroCuentaBancaria) {
         super(dni, nombre, direccion);
-        if (numeroCuentaBancaria == null || numeroCuentaBancaria.isBlank()) {
-            throw new IllegalArgumentException("El número de cuenta bancaria es obligatorio.");
-        }
-        this.numeroCuentaBancaria = numeroCuentaBancaria.trim();
+        setNumeroCuentaBancaria(numeroCuentaBancaria);
     }
 
     @Override
@@ -21,8 +18,8 @@ public class ResponsablePago extends Persona {
     }
 
     public void setNumeroCuentaBancaria(String numeroCuentaBancaria) {
-        if (numeroCuentaBancaria == null || numeroCuentaBancaria.isBlank()) {
-            throw new IllegalArgumentException("El número de cuenta bancaria no puede estar vacío.");
+        if (numeroCuentaBancaria == null || numeroCuentaBancaria.trim().isEmpty()) {
+            throw new IllegalArgumentException("El numero de cuenta bancaria es obligatorio.");
         }
         this.numeroCuentaBancaria = numeroCuentaBancaria.trim();
     }

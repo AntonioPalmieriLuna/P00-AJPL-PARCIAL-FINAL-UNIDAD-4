@@ -144,7 +144,7 @@ public class MenuConsola {
     }
 
     private void darDeBajaNino() {
-        String matricula = leerTexto("Ingrese la matricula del nino a dar de baja: ");
+        String matricula = leerTexto("Ingrese la matricula del niño a dar de baja: ");
         Nino nino = guarderia.buscarNinoPorMatricula(matricula);
         if (nino == null) {
             System.out.println("No se encontro ningun niño con esa matricula.");
